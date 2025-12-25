@@ -1,0 +1,79 @@
+/* 1. Basic Setup */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* 2. The Navigation Bar (The "Sticker" at the top) */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px; /* Fixed height makes it easier to manage */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: white; /* Start with white */
+    transition: all 0.4s ease;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+/* Styling the content boxes so the page isn't just white */
+.content-box {
+    height: 400px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    border-radius: 10px;
+}
+
+.box-1 { background-color: #3498db; } /* Blue */
+.box-2 { background-color: #e74c3c; } /* Red */
+.box-3 { background-color: #2ecc71; } /* Green */
+
+/* 3. The Content Area (FIXES THE OVERLAP) */
+section {
+    margin-top: 100px; /* This creates a gap so text starts AFTER the menu */
+    padding: 40px;
+    height: 150vh; /* Adds extra height so you can actually scroll */
+}
+/* 4. Menu Links Styling */
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+/* 5. Hover Effect (Changes color when mouse is over) */
+nav ul li a:hover {
+    color: #007bff; /* Turns blue */
+    background-color: #e7f3ff;
+    border-radius: 5px;
+}
+/* 6. Scroll Effect (Triggered by JavaScript) */
+nav.scrolled {
+    background-color: #333; /* Changes background to dark gray */
+    height: 60px; /* Shrinks slightly for a cool effect */
+}
+
+nav.scrolled a, nav.scrolled .logo {
+    color: white; /* Changes text to white so it's readable */
+}
